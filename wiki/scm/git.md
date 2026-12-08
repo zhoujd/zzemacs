@@ -348,3 +348,13 @@ Git
 
     # Do not ignore .gitignore
     !.gitignore
+
+## Remove the worktree first
+
+    $ git worktree remove /tmp/wt-tuiwrap
+    $ git branch -D fix-tui-state-wrap
+
+## Keep the worktree, switch it to another branch
+
+    $ git -C /tmp/wt-tuiwrap checkout --detach
+    $ git branch -D fix-tui-state-wrap

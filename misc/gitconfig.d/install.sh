@@ -97,6 +97,10 @@ git config --global alias.upd   "update-index --chmod=+x"
 git config --global alias.dn    "diff --pretty=format: --name-only"
 git config --global alias.sn    "show --pretty=format: --name-only"
 git config --global alias.su    "submodule update --init --recursive"
+git config --global alias.wt    "worktree"
+git config --global alias.wtl   "worktree list"
+git config --global alias.wtp   "worktree prune"
+git config --global alias.wtr   "worktree remove"
 
 ## log
 git config --global alias.glog  'log --graph --pretty=customtree --abbrev-commit'
